@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Fitzpatrick Skin Type Analysis API — YCO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__left">
+    <button class="header-hamburger" id="hamburgerBtn" aria-label="menu"><img src="assets/YCO/icons/mb_nav.png" alt=""></button>
+    <a href="#" class="site-header__logo">
+      <img class="logo-full" src="assets/YCO/logos/Logo.png" alt="YCO logo">
+      <img class="logo-icon-only" src="assets/YCO/logos/Logo symbol.png" alt="YCO logo">
+    </a>
+    <nav class="main-nav">
+      <div class="main-nav__item">
+        <a class="main-nav__link" href="#">Product
+          <img class="main-nav__chevron main-nav__chevron--close" src="assets/YCO/icons/Icon_close.svg" alt="">
+          <img class="main-nav__chevron main-nav__chevron--open" src="assets/YCO/icons/Icon_open.svg" alt="">
+        </a>
+        <div class="megamenu">
+          <div class="megamenu__inner">
+            <div class="megamenu__links">
+              <div class="megamenu__col megamenu__col--split">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI PHOTO EDITING_OL.svg" alt="">AI PHOTO EDITING</div>
+                <div class="megamenu__col-links">
+                  <div class="megamenu__sublinks">
+                    <a class="megamenu__link" href="#">AI Agent <span class="tag-new">NEW</span></a>
+                    <a class="megamenu__link" href="#">Photo Enhancer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">Photo Repair <span class="tag-new">NEW</span></a>
+                    <a class="megamenu__link" href="#">AI Colorize</a>
+                    <a class="megamenu__link" href="#">AI Replace</a>
+                    <a class="megamenu__link" href="#">AI Image Extender <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">Image Converter</a>
+                    <a class="megamenu__link" href="#">Resize</a>
+                  </div>
+                  <div class="megamenu__sublinks">
+                    <a class="megamenu__link" href="#">AI Image Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">Object Removal</a>
+                    <a class="megamenu__link" href="#">Remove Background <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">Effects <span class="tag-new">NEW</span></a>
+                    <a class="megamenu__link" href="#">Batch Photo Enhancer</a>
+                    <a class="megamenu__link" href="#">Batch Image Converter</a>
+                  </div>
+                </div>
+                <a class="megamenu__all" href="#">All Tools ›</a>
+              </div>
+              <div class="megamenu__col megamenu__col--split">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI PORTRAIT_OL.svg" alt="">AI PORTRAIT</div>
+                <div class="megamenu__col-links">
+                  <div class="megamenu__sublinks">
+                    <a class="megamenu__link" href="#">AI Hairstyle Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">Body Reshape <span class="tag-new">NEW</span></a>
+                    <a class="megamenu__link" href="#">AI Face Reshape <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">AI Face Retouch</a>
+                    <a class="megamenu__link" href="#">AI Clothes <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                    <a class="megamenu__link" href="#">AI Face Swap</a>
+                    <a class="megamenu__link" href="#">AI Face Shape Detector</a>
+                    <a class="megamenu__link" href="#">AI Makeup Virtual Try On</a>
+                  </div>
+                  <div class="megamenu__sublinks">
+                    <a class="megamenu__link" href="#">AI Hair Color</a>
+                    <a class="megamenu__link" href="#">AI Makeup Transfer</a>
+                    <a class="megamenu__link" href="#">AI Headshot Generator</a>
+                    <a class="megamenu__link" href="#">AI Beard Generator</a>
+                    <a class="megamenu__link" href="#">AI Studio Generator</a>
+                    <a class="megamenu__link" href="#">AI Avatar Generator</a>
+                  </div>
+                </div>
+                <a class="megamenu__all" href="#">All Tools ›</a>
+              </div>
+              <div class="megamenu__col">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI VIDEO EDITING_OL.svg" alt="">AI VIDEO</div>
+                <a class="megamenu__link" href="#">Video Enhancer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">Image to Video <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">Text to Video <span class="tag-new">NEW</span></a>
+                <a class="megamenu__link" href="#">Video Object Removal <span class="tag-new">NEW</span></a>
+                <a class="megamenu__link" href="#">AI Video Editor <span class="tag-new">NEW</span></a>
+                <a class="megamenu__link" href="#">Video Face Swap</a>
+                <a class="megamenu__link" href="#">Video Style Transfer</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-nav__item">
+        <a class="main-nav__link" href="#">Use Case
+          <img class="main-nav__chevron main-nav__chevron--close" src="assets/YCO/icons/Icon_close.svg" alt="">
+          <img class="main-nav__chevron main-nav__chevron--open" src="assets/YCO/icons/Icon_open.svg" alt="">
+        </a>
+        <div class="megamenu">
+          <div class="megamenu__inner">
+            <div class="megamenu__links">
+              <div class="megamenu__col">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI PHOTO EDITING_OL.svg" alt="">AI PHOTO EDITING</div>
+                <a class="megamenu__link" href="#">Animate Old Photos <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">Animate Photo</a>
+                <a class="megamenu__link" href="#">AI Watermark Remover</a>
+                <a class="megamenu__link" href="#">Unblur Image</a>
+                <a class="megamenu__link" href="#">Remove People from Photo <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__all" href="#">All Tools ›</a>
+              </div>
+              <div class="megamenu__col">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI PORTRAIT_OL.svg" alt="">AI PORTRAIT</div>
+                <a class="megamenu__link" href="#">Virtual Piercing Filter <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">AI Polaroid Filter</a>
+                <a class="megamenu__link" href="#">AI Outfit Changer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">AI Bald Filter</a>
+                <a class="megamenu__all" href="#">All Tools ›</a>
+              </div>
+              <div class="megamenu__col">
+                <div class="megamenu__col-title"><img src="assets/YCO/icons/AI VIDEO EDITING_OL.svg" alt="">AI VIDEO</div>
+                <a class="megamenu__link" href="#">AI Hug Generator</a>
+                <a class="megamenu__link" href="#">AI Dance Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">AI Fight Generator</a>
+                <a class="megamenu__link" href="#">4K AI Video Upscaler <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">AI Anime Video Filter <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+                <a class="megamenu__link" href="#">AI Fly Generator</a>
+                <a class="megamenu__all" href="#">All Tools ›</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main-nav__item">
+        <a class="main-nav__link" href="#">Pricing</a>
+        <div class="pricing-drop">
+          <div class="pricing-drop__item"><img class="pricing-drop__check" src="assets/YCO/icons/icon-menu-pricing.svg" alt="">Download without watermark</div>
+          <div class="pricing-drop__item"><img class="pricing-drop__check" src="assets/YCO/icons/icon-menu-pricing.svg" alt="">Access to AI Photo Editing Tools</div>
+          <div class="pricing-drop__item"><img class="pricing-drop__check" src="assets/YCO/icons/icon-menu-pricing.svg" alt="">Unused credits roll over</div>
+          <a class="btn btn-primary" href="#">Get Credits Now</a>
+        </div>
+      </div>
+      <a class="main-nav__link" href="#" target="_blank">API <img class="btn-icon-lead" src="assets/YCO/icons/Icon_open_window.svg" alt="opens in new window"></a>
+    </nav>
+  </div>
+  <div class="site-header__right">
+    <button class="header-icon-btn header-icon-btn--premium"><img src="assets/YCO/icons/icon_premium.png" alt="premium"></button>
+    <button class="header-icon-btn header-icon-btn--edit"><img src="assets/YCO/icons/icon_editing.png" alt="editing"></button>
+    <a class="btn btn-outline" href="#"><img class="btn-icon-lead" src="assets/YCO/icons/dt_icon_editing.svg" alt="">Start Editing</a>
+    <a class="btn btn-primary" href="#">Log In / Sign Up</a>
+    <a class="btn btn-primary btn-primary--sm" href="#">Sign Up</a>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer__backdrop" id="drawerBackdrop"></div>
+  <div class="mobile-drawer__panel">
+    <div class="mobile-drawer__top">
+      <button class="mobile-drawer__close" id="drawerClose"><img src="assets/YCO/icons/mb_nav_close.png" alt="close"></button>
+      <div class="mobile-drawer__logo">
+        <img class="mobile-drawer__logo-badge" src="assets/YCO/logos/Logo symbol.png" alt="">
+        <img class="mobile-drawer__logo-word" src="assets/YCO/logos/mb_Logo.png" alt="YCO Online Editor">
+      </div>
+    </div>
+    <a class="mobile-drawer__login" href="#">Log in / Sign up</a>
+    <ul class="mobile-drawer__list">
+      <li class="mobile-drawer__item" data-submenu="product">Product <svg class="ic-chevron" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+      <li class="mobile-drawer__item" data-submenu="usecase">Use Case <svg class="ic-chevron" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+      <li class="mobile-drawer__item"><span style="display:flex;align-items:center;gap:8px;"><img src="assets/YCO/icons/icon_premium.png" alt="">Pricing</span></li>
+      <li class="mobile-drawer__item">API <img class="mobile-drawer__item-icon--open" src="assets/YCO/icons/Icon_open_window.svg" alt="opens in new window"></li>
+    </ul>
+    <div class="mobile-submenu" data-submenu-panel="product">
+      <div class="mobile-submenu__top">
+        <button class="mobile-submenu__back"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button> Product
+      </div>
+      <div class="mobile-submenu__body">
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI PHOTO EDITING</div>
+        <a class="mobile-submenu__link" href="#">AI Agent <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">Photo Enhancer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Photo Repair <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">AI Colorize</a>
+        <a class="mobile-submenu__link" href="#">AI Replace</a>
+        <a class="mobile-submenu__link" href="#">AI Image Extender <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Image Converter</a>
+        <a class="mobile-submenu__link" href="#">Resize</a>
+        <a class="mobile-submenu__link" href="#">AI Image Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Object Removal</a>
+        <a class="mobile-submenu__link" href="#">Remove Background <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Effects <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">Batch Photo Enhancer</a>
+        <a class="mobile-submenu__link" href="#">Batch Image Converter</a>
+        <a class="mobile-submenu__all" href="#">All Tools ›</a>
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI PORTRAIT</div>
+        <a class="mobile-submenu__link" href="#">AI Hairstyle Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Body Reshape <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">AI Face Reshape <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Face Retouch</a>
+        <a class="mobile-submenu__link" href="#">AI Clothes <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Face Swap</a>
+        <a class="mobile-submenu__link" href="#">AI Face Shape Detector</a>
+        <a class="mobile-submenu__link" href="#">AI Makeup Virtual Try On</a>
+        <a class="mobile-submenu__link" href="#">AI Hair Color</a>
+        <a class="mobile-submenu__link" href="#">AI Makeup Transfer</a>
+        <a class="mobile-submenu__link" href="#">AI Headshot Generator</a>
+        <a class="mobile-submenu__link" href="#">AI Beard Generator</a>
+        <a class="mobile-submenu__link" href="#">AI Studio Generator</a>
+        <a class="mobile-submenu__link" href="#">AI Avatar Generator</a>
+        <a class="mobile-submenu__all" href="#">All Tools ›</a>
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI VIDEO</div>
+        <a class="mobile-submenu__link" href="#">Video Enhancer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Image to Video <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Text to Video <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">Video Object Removal <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">AI Video Editor <span class="tag-new">NEW</span></a>
+        <a class="mobile-submenu__link" href="#">Video Face Swap</a>
+        <a class="mobile-submenu__link" href="#">Video Style Transfer</a>
+      </div>
+    </div>
+    <div class="mobile-submenu" data-submenu-panel="usecase">
+      <div class="mobile-submenu__top">
+        <button class="mobile-submenu__back"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button> Use Case
+      </div>
+      <div class="mobile-submenu__body">
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI PHOTO EDITING</div>
+        <a class="mobile-submenu__link" href="#">Animate Old Photos <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">Animate Photo</a>
+        <a class="mobile-submenu__link" href="#">AI Watermark Remover</a>
+        <a class="mobile-submenu__link" href="#">Unblur Image</a>
+        <a class="mobile-submenu__link" href="#">Remove People from Photo <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__all" href="#">All Tools ›</a>
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI PORTRAIT</div>
+        <a class="mobile-submenu__link" href="#">Virtual Piercing Filter <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Polaroid Filter</a>
+        <a class="mobile-submenu__link" href="#">AI Outfit Changer <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Bald Filter</a>
+        <a class="mobile-submenu__all" href="#">All Tools ›</a>
+        <div class="mobile-submenu__cat"><span class="mobile-submenu__cat-bar"></span>AI VIDEO</div>
+        <a class="mobile-submenu__link" href="#">AI Hug Generator</a>
+        <a class="mobile-submenu__link" href="#">AI Dance Generator <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Fight Generator</a>
+        <a class="mobile-submenu__link" href="#">4K AI Video Upscaler <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Anime Video Filter <img class="tag-hot" src="assets/YCO/icons/hot.gif" alt="HOT"></a>
+        <a class="mobile-submenu__link" href="#">AI Fly Generator</a>
+        <a class="mobile-submenu__all" href="#">All Tools ›</a>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="topbanner" id="topbanner">
+  <div class="topbanner__media" id="topbannerMedia">
+    <video class="topbanner__video topbanner__video--dt" autoplay loop muted playsinline poster="assets/project/topbanner/dt-TopBanner_AI Fitzpatrick Skin Type Analysis-0.jpg"><source src="assets/project/topbanner/dt-TopBanner_AI Fitzpatrick Skin Type Analysis.mp4" type="video/mp4"></video>
+    <video class="topbanner__video topbanner__video--pd" autoplay loop muted playsinline poster="assets/project/topbanner/pd-TopBanner_AI Fitzpatrick Skin Type Analysis-0.jpg"><source src="assets/project/topbanner/pd-TopBanner_AI Fitzpatrick Skin Type Analysis.mp4" type="video/mp4"></video>
+    <video class="topbanner__video topbanner__video--mb" autoplay loop muted playsinline poster="assets/project/topbanner/mb-TopBanner_AI Fitzpatrick Skin Type Analysis-0.jpg"><source src="assets/project/topbanner/mb-TopBanner_AI Fitzpatrick Skin Type Analysis.mp4" type="video/mp4"></video>
+    <span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content"><span class="aigc-wm__long">AI-generated</span><span class="aigc-wm__short">AI</span></span>
+  </div>
+  <div class="topbanner__content topbanner__content--desktop">
+    <div class="topbanner__inner">
+      <h1>AI Fitzpatrick Skin Type Analysis API</h1>
+      <p>Classify skin from a single photo to personalize skincare and SPF recommendations.</p>
+      <div class="topbanner__cta">
+        <a class="btn btn-primary" href="#">Free API Key</a>
+        <a class="btn btn-outline btn-outline--sm" href="#">API Documentation</a>
+      </div>
+    </div>
+  </div>
+  <div class="topbanner__content topbanner__content--narrow">
+    <div class="topbanner__inner">
+      <h1>AI Fitzpatrick Skin Type Analysis API</h1>
+      <p>Classify skin from a single photo to personalize skincare and SPF recommendations.</p>
+      <div class="topbanner__cta">
+        <a class="btn btn-primary" href="#">Free API Key</a>
+        <a class="btn btn-outline btn-outline--sm" href="#">API Documentation</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title mb-left" style="margin-bottom:20px;">Built on the Fitzpatrick Scale</h2>
+    <p class="intro-text mb-left intro-gap">Introduced by Dr. Thomas B. Fitzpatrick, the Fitzpatrick scale classifies skin by melanin level and response to UV exposure. The API evaluates facial skin characteristics with computer vision and machine learning models and returns one standardized type, from I to VI.</p>
+    <h2 class="section-title mb-left skintype__title">Six Skin Types, Six Sun Reactions</h2>
+    <p data-name="AIGC Watermark" class="aigc-note">Thumbnails include AI-generated images</p>
+    <div class="skintype">
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-01.jpg" alt="Type I: Almost Always Burns"></div><p>Type I: Almost Always Burns</p></div>
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-02.jpg" alt="Type II: Usually Burns, Tans Minimally"></div><p>Type II: Usually Burns, Tans Minimally</p></div>
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-03.jpg" alt="Type III: Sometimes Burns, Gradual Tan"></div><p>Type III: Sometimes Burns, Gradual Tan</p></div>
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-04.jpg" alt="Type IV: Rarely Burns, Tans Easily"></div><p>Type IV: Rarely Burns, Tans Easily</p></div>
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-05.jpg" alt="Type V: Very Rarely Burns"></div><p>Type V: Very Rarely Burns</p></div>
+      <div class="skintype__item"><div class="skintype__img"><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_thumb-06.jpg" alt="Type VI: Almost Never Burns"></div><p>Type VI: Almost Never Burns</p></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="zigzag-row">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><video autoplay loop muted playsinline poster="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_01.jpg"><source src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_01.mp4" type="video/mp4"></video></div>
+      <div class="zigzag-row__text">
+        <h3>Power Personalized Skincare and Digital Health</h3>
+        <p>Pass the Fitzpatrick type straight into your recommendation engine or intake flow.</p>
+        <ul>
+          <li>Match sunscreen and skincare recommendations to each user's tendency to burn or tan</li>
+          <li>Build product recommendation workflows for eCommerce</li>
+          <li>Add a structured skin type to digital health profiles</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">Get Your Free API Key</a></div>
+      </div>
+    </div>
+    <div class="zigzag-row zigzag-row--rev">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_02.jpg" alt="Actionable Error Codes for Better Photos"></div>
+      <div class="zigzag-row__text">
+        <h3>Actionable Error Codes for Better Photos</h3>
+        <p>When a photo can't be analyzed, the API returns a specific error code, so your UI can guide the user to retake it.</p>
+        <ul>
+          <li>Flags images with a shorter side under 320 pixels</li>
+          <li>Reports a face that is cut off, too small or outside the frame</li>
+          <li>Detects dim lighting and a front-facing head angle over 10 degrees off straight</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">API Documentation</a></div>
+      </div>
+    </div>
+    <div class="zigzag-row">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><video autoplay loop muted playsinline poster="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_03.jpg"><source src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_S03.mp4" type="video/mp4"></video></div>
+      <div class="zigzag-row__text">
+        <h3>Integrate Your Way</h3>
+        <p>The result is a single fitzpatrick_scale value from I to VI that a frontend or recommendation engine reads directly.</p>
+        <ul>
+          <li>Send an uploaded file or a public image URL as input</li>
+          <li>Get the result by webhook or by polling the task</li>
+          <li>Pick one face in a group photo with the optional pre-process step</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">Get Your Free API Key</a></div>
+      </div>
+    </div>
+    <div class="zigzag-row zigzag-row--rev">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_04.jpg" alt="Built on ISO/IEC 27001:2022 and GDPR Principles"></div>
+      <div class="zigzag-row__text">
+        <h3>Built on ISO/IEC 27001:2022 and GDPR Principles</h3>
+        <p>Protecting the data of brands and their end users is a core commitment at Perfect Corp.</p>
+        <ul>
+          <li>ISO/IEC 27001:2022 covers strict access control and risk management policies</li>
+          <li>GDPR principles apply to all solution users, regardless of their country of origin</li>
+          <li>Solutions are designed with safety at the center stage</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">Contact Us</a></div>
+      </div>
+    </div>
+    <div class="zigzag-row">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_05.jpg" alt="Call the AI Fitzpatrick Skin Type Analysis API From an MCP Client"></div>
+      <div class="zigzag-row__text">
+        <h3>Call the AI Fitzpatrick Skin Type Analysis API From an MCP Client</h3>
+        <p>AI_Fitzpatrick_Skin_Type_Analysis is a YouCam MCP tool, so an MCP client calls it with your API key and handles the polling for you.</p>
+        <ul>
+          <li>Add one entry to your MCP configuration file and supply your API key</li>
+          <li>Works with Claude Desktop, Cursor and Copilot in VS Code</li>
+          <li>Sits with the other face and skin tools in YouCam for Beauty &amp; Skin Care</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">MCP Documentation</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title mb-left" style="margin-bottom:40px;">Where Teams Use the AI Fitzpatrick Skin Type Analysis API</h2>
+    <div class="teamscards">
+      <div class="teamscards__card">
+        <div class="teamscards__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_06.jpg" alt="Retailers and Beauty Brands"></div>
+        <h3>Retailers and Beauty Brands</h3>
+        <p>A shopper takes one photo and sees sunscreen and skincare matched to their skin type.</p>
+        <a class="teamscards__learnmore" href="#">Contact Us<img src="assets/YCO/icons/icon_arrow.png" alt=""></a>
+      </div>
+      <div class="teamscards__card">
+        <div class="teamscards__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_07.jpg" alt="Digital Health Apps"></div>
+        <h3>Digital Health Apps</h3>
+        <p>Add a structured skin type to intake flows in digital health platforms.</p>
+        <a class="teamscards__learnmore" href="#">Contact Us<img src="assets/YCO/icons/icon_arrow.png" alt=""></a>
+      </div>
+      <div class="teamscards__card">
+        <div class="teamscards__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_08.jpg" alt="Skincare App Developers"></div>
+        <h3>Skincare App Developers</h3>
+        <p>Guide users on UV protection with a type that reflects how their skin tends to burn or tan.</p>
+        <a class="teamscards__learnmore" href="#">Contact Us<img src="assets/YCO/icons/icon_arrow.png" alt=""></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section--step-bg">
+  <div class="container container--step">
+    <h2 class="section-title step-title">How to Use the AI Fitzpatrick Skin Type Analysis API</h2>
+    <div class="step-list">
+      <div class="step-item">
+        <img class="step-illustration" src="assets/project/UseCase/fitapatrick_skin_type-step_01.png" alt="Step 1">
+        <div class="step-item__body">
+          <div class="step-item__label">STEP <b>1</b></div>
+          <h4>Capture and Upload the Photo</h4>
+          <p>Take a front-facing photo with adequate lighting and the face clearly visible, then upload it with the file API.</p>
+        </div>
+      </div>
+      <div class="step-arrow" aria-hidden="true"><svg width="31" height="23" viewBox="0 0 31 23" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M31 10.0817L31 4L15.5 16.9183L1.03466e-06 4L7.6882e-07 10.0817L15.5 23L31 10.0817Z" fill="currentColor"/></svg></div>
+      <div class="step-item">
+        <img class="step-illustration" src="assets/project/UseCase/fitapatrick_skin_type-step_02.png" alt="Step 2">
+        <div class="step-item__body">
+          <div class="step-item__label">STEP <b>2</b></div>
+          <h4>Run the Analysis Task</h4>
+          <p>Submit the task with the file ID or image URL, and keep the task_id the response returns.</p>
+        </div>
+      </div>
+      <div class="step-arrow" aria-hidden="true"><svg width="31" height="23" viewBox="0 0 31 23" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M31 10.0817L31 4L15.5 16.9183L1.03466e-06 4L7.6882e-07 10.0817L15.5 23L31 10.0817Z" fill="currentColor"/></svg></div>
+      <div class="step-item">
+        <img class="step-illustration" src="assets/project/UseCase/fitapatrick_skin_type-step_03.png" alt="Step 3">
+        <div class="step-item__body">
+          <div class="step-item__label">STEP <b>3</b></div>
+          <h4>Get the Skin Type</h4>
+          <p>When the task succeeds, read the Fitzpatrick type from the result.</p>
+        </div>
+      </div>
+    </div>
+    <div class="step-cta"><a class="step-cta__link" href="#">API Documentation<img class="step-cta__icon" src="assets/YCO/icons/icon_arrow.png" alt=""></a></div>
+  </div>
+</section>
+<section class="logowall-section">
+  <div class="container container--wide">
+    <h2 class="section-title section-title--tight mb-left">AI Fitzpatrick Skin Type Analysis API Supports All Major Frameworks</h2>
+    <p class="intro-text mb-left">The documentation has sample code for each of these, ready to adapt to your project.</p>
+    <div class="logowall">
+      <div class="logowall__card"><div class="logowall__media"><img src="assets/YCO/illustrations/img_JavaScript.jpg" alt="JavaScript &amp; Java"></div><div class="logowall__label">JavaScript &amp; Java</div></div>
+      <div class="logowall__card"><div class="logowall__media"><img src="assets/YCO/illustrations/img_Python.jpg" alt="Python"></div><div class="logowall__label">Python</div></div>
+      <div class="logowall__card"><div class="logowall__media"><img src="assets/YCO/illustrations/img_PHP.jpg" alt="PHP"></div><div class="logowall__label">PHP</div></div>
+      <div class="logowall__card"><div class="logowall__media"><img src="assets/YCO/illustrations/img_Node_js.jpg" alt="Node.js"></div><div class="logowall__label">Node.js</div></div>
+      <div class="logowall__card"><div class="logowall__media"><img src="assets/YCO/illustrations/img_curl.jpg" alt="curl"></div><div class="logowall__label">curl</div></div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2 class="section-title mb-left" style="margin-bottom:20px;">Build a Fuller Skin Profile With YouCam APIs</h2>
+    <p class="intro-text mb-left intro-gap">Pair the Fitzpatrick type with the AI Facial Color Tones Analyzer and AI Skin Analysis for a fuller skin profile. Facial Color Tones detects skin tone and eye, eyebrow, lip and hair colors; Skin Analysis scores selected skin concerns. All three are Face &amp; Skin Analysis tools in YouCam for Beauty &amp; Skin Care.</p>
+    <div class="zigzag-row">
+      <div class="zigzag-row__media"><span class="aigc-wm" data-name="AIGC Watermark" role="note" aria-label="AI-generated content">AI</span><img src="assets/project/UseCase/AI Fitzpatrick Skin Type Analysis_09.jpg" alt="Flexible API Plans for Every Scale"></div>
+      <div class="zigzag-row__text">
+        <h3>Flexible API Plans for Every Scale</h3>
+        <p>Each Fitzpatrick analysis task uses 10 units.</p>
+        <ul>
+          <li>Get a free API key to start building</li>
+          <li>No units are charged for tasks that fail</li>
+          <li>Compare unit plans on the API pricing page</li>
+        </ul>
+        <div class="zigzag-row__cta"><a class="btn btn-outline btn-outline--sm" href="#">API Pricing</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section faq">
+  <div class="container">
+    <h2 class="section-title mb-left">AI Fitzpatrick Skin Type Analysis API FAQs</h2>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item is-open">
+        <button class="faq-item__q"><span>What does the API return?</span><img src="assets/YCO/icons/Icon_open.svg" alt=""></button>
+        <div class="faq-item__a"><p>One of six Fitzpatrick skin types, from I to VI, in the fitzpatrick_scale field, plus the engine processing time in seconds.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>What do the six Fitzpatrick types mean?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>Type I almost always burns and never tans, Type II usually burns and tans minimally, Type III sometimes burns and tans gradually, Type IV rarely burns and tans easily, Type V very rarely burns, and Type VI almost never burns.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>What image does the API accept?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>A JPG or JPEG file under 10 MB, with the shorter side at least 320 pixels and the longer side no more than 4096 pixels.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>How many units does one task use?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>One analysis task uses 10 units, and usage is charged only when the task completes successfully.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>What if the photo has more than one face?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>Run the optional pre-process step first. It returns the coordinates of each detected face, and you pass the position of the one you want as the index.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>Which photo problems cause an error?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>Images under 320 pixels, a face that is cut off, too small or too large for the frame, dim lighting and an off-angle face each return their own error code.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>Do I need to poll for the result?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>You can configure a webhook to be notified when the task completes, or poll the task endpoint until the status changes from running to success or error.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-item__q"><span>Can I call it from an MCP client?</span><img src="assets/YCO/icons/Icon_close.svg" alt=""></button>
+        <div class="faq-item__a"><p>Yes. AI_Fitzpatrick_Skin_Type_Analysis is a YouCam MCP tool, so clients such as Claude Desktop, Cursor and Copilot in VS Code can call it with your API key.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section cta-end">
+  <div class="container">
+    <div class="cta-end__text">
+      <h2 class="section-title">Bring the AI Fitzpatrick Skin Type Analysis API to Your App</h2>
+      <p>Get a free API key and add Fitzpatrick skin typing to your skincare and sunscreen recommendations.</p>
+    </div>
+    <a class="btn btn-primary btn-primary--lg" href="#">Get Your Free API Key</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__brand">
+      <div class="site-footer__brand-info">
+        <img class="site-footer__logo" src="assets/YCO/logos/footer_logo.png" alt="YCO">
+        <small id="copyright"></small>
+      </div>
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-switch__btn" id="langBtn" aria-label="Language: English">
+          <img src="assets/YCO/icons/ico_language.png" alt="">
+          <svg class="lang-switch__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6.5 9.5L12 15L17.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="visually-hidden">English</span>
+        </button>
+        <div class="lang-switch__list">
+          <button>English</button><button>正體中文</button><button>日本語</button><button>한국어</button>
+          <button>Deutsch</button><button>Français</button><button>Español</button><button>简体中文</button>
+        </div>
+      </div>
+    </div>
+    <div class="site-footer__cols">
+      <div class="site-footer__col">
+        <h4>Product</h4>
+        <a href="#">Photo Enhance</a><a href="#">AI Hair</a><a href="#">AI Replace</a><a href="#">AI Headshot</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>Support</h4>
+        <a href="#">Pricing</a><a href="#">Blogs</a><a href="#">FAQ</a><a href="#">Affiliate Program</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>Legal</h4>
+        <a href="#">Privacy policy</a><a href="#">Terms of use</a><a href="#">Legal notice</a>
+      </div>
+      <div class="site-footer__col">
+        <h4>API</h4>
+        <a class="site-footer__col-link--icon" href="#" target="_blank">API Platform
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M1 9.5V2.5C1 2.10218 1.15815 1.72076 1.43945 1.43945C1.72076 1.15815 2.10218 1 2.5 1H5.5C5.77614 1 6 1.22386 6 1.5C6 1.77614 5.77614 2 5.5 2H2.5C2.36739 2 2.24025 2.05272 2.14648 2.14648C2.05272 2.24025 2 2.36739 2 2.5V9.5C2 9.63261 2.05272 9.75975 2.14648 9.85352C2.24025 9.94728 2.36739 10 2.5 10H9.5C9.63261 10 9.75975 9.94728 9.85352 9.85352C9.94728 9.75975 10 9.63261 10 9.5V6.5C10 6.22386 10.2239 6 10.5 6C10.7761 6 11 6.22386 11 6.5V9.5C11 9.89783 10.8419 10.2792 10.5605 10.5605C10.2792 10.8419 9.89783 11 9.5 11H2.5C2.10218 11 1.72076 10.8419 1.43945 10.5605C1.15815 10.2792 1 9.89782 1 9.5ZM11 4.5C11 4.77614 10.7761 5 10.5 5C10.2239 5 10 4.77614 10 4.5V2.70703L6.35352 6.35352C6.15825 6.54878 5.84175 6.54878 5.64648 6.35352C5.45122 6.15825 5.45122 5.84175 5.64648 5.64648L9.29297 2H7.5C7.22386 2 7 1.77614 7 1.5C7 1.22386 7.22386 1 7.5 1H10.5C10.7761 1 11 1.22386 11 1.5V4.5Z" fill="currentColor"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
